@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R.M Engineering College - Admission</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="header-banner">
+        <img src="images/college-image.jpg" alt="R.M Engineering College" id="college-image">
+        <div class="banner-overlay">
+            <h1>R.M ENGINEERING COLLEGE</h1>
+            <p class="subtitle">Admission Portal</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="form-container">
+            <h2>Admission Form</h2>
+            <form id="admissionForm">
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-user"></i> NAME:
+                    </label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-school"></i> SCHOOL:
+                    </label>
+                    <input type="text" id="school" name="school" required>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-phone"></i> MOBILE No:
+                    </label>
+                    <input type="tel" id="mobile" name="mobile" required>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-map-marker-alt"></i> PLACE:
+                    </label>
+                    <input type="text" id="place" name="place" required>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-calculator"></i> MATHS:
+                    </label>
+                    <input type="number" id="maths" name="maths" min="0" max="100" required>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-atom"></i> PHYSICS:
+                    </label>
+                    <input type="number" id="physics" name="physics" min="0" max="100" required>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-flask"></i> CHEMISTRY:
+                    </label>
+                    <input type="number" id="chemistry" name="chemistry" min="0" max="100" required>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-venus-mars"></i> GENDER:
+                    </label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Select Gender</option>
+                        <option value="MALE">MALE</option>
+                        <option value="FEMALE">FEMALE</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-users"></i> COMMUNITY:
+                    </label>
+                    <select id="community" name="community" required>
+                        <option value="">Select Community</option>
+                        <option value="BC">BC</option>
+                        <option value="MBC">MBC</option>
+                        <option value="SC">SC</option>
+                        <option value="ST">ST</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-graduation-cap"></i> FIRST GRADUATE:
+                    </label>
+                    <select id="firstGraduate" name="firstGraduate" required>
+                        <option value="">Select Option</option>
+                        <option value="YES">YES</option>
+                        <option value="NO">NO</option>
+                    </select>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" class="btn btn-submit">
+                        <i class="fas fa-check-circle"></i> Submit
+                    </button>
+                    <button type="button" class="btn btn-clear" id="clearCart">
+                        <i class="fas fa-trash"></i> Clear Cart
+                    </button>
+                </div>
+            </form>
+
+            <div id="eligibilityMessage" class="eligibility-message hidden">
+                <div class="message-content">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>YOU ARE ELIGIBLE FOR R M ENGINEERING COLLEGE B.E COURSE WITH FULL SCHOLARSHIP</h3>
+                </div>
+                <div id="qrCodeContainer" class="qr-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+
